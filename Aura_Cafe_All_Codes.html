@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جميع أكواد مشروع Aura Café</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+      padding: 15px;
+      margin: 0;
+    }
+    h1 {
+      text-align: center;
+      color: #d4a373;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+    .code-box {
+      background: #1e1e1e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 25px;
+    }
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      direction: ltr;
+    }
+    .file-title {
+      font-weight: bold;
+      color: #d4a373;
+      font-size: 18px;
+    }
+    button {
+      background: #8b5a2b;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    button:active {
+      background: #a46b35;
+    }
+    pre {
+      background: #0d0d0d;
+      color: #d4d4d4;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+      direction: ltr;
+      text-align: left;
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.5;
+      max-height: 280px;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>جميع أكواد مشروع Aura Café (اضغط Copy لنسخ كل ملف)</h1>
+  
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">1. index.html</span>
+      <button onclick="copyCode('code-index', this)">Copy Code</button>
+    </div>
+    <pre id="code-index">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Welcome to Aura Café - Specialty coffee and fresh pastries.&quot;&gt;
+  &lt;title&gt;Aura Café | Home&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot; class=&quot;active&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;section class=&quot;hero&quot;&gt;
+      &lt;h1&gt;Freshly Roasted Coffee Every Morning&lt;/h1&gt;
+      &lt;p&gt;Experience artisan coffee and homemade desserts in a cozy atmosphere.&lt;/p&gt;
+      &lt;img src=&quot;images/hero-coffee.jpg&quot; alt=&quot;Iced Spanish latte and fresh butter croissant on a wooden table&quot; style=&quot;width: 100%; max-height: 400px; object-fit: cover; border-radius: 8px; margin: 1.5rem 0;&quot;&gt;
+      &lt;a href=&quot;menu.html&quot; class=&quot;btn&quot;&gt;Explore Our Menu&lt;/a&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">2. menu.html</span>
+      <button onclick="copyCode('code-menu', this)">Copy Code</button>
+    </div>
+    <pre id="code-menu">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Explore Aura Café menu featuring specialty espresso, iced lattes, and fresh pastries.&quot;&gt;
+  &lt;title&gt;Aura Café | Menu&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot; class=&quot;active&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;h1&gt;Our Menu&lt;/h1&gt;
+    &lt;p&gt;Filter by category to find your favorite drink or treat.&lt;/p&gt;
+
+    &lt;div style=&quot;margin: 1.2rem 0; display: flex; gap: 0.5rem; flex-wrap: wrap;&quot;&gt;
+      &lt;button class=&quot;filter-btn&quot; data-category=&quot;all&quot; style=&quot;padding: 0.5rem 1rem; cursor: pointer;&quot;&gt;All&lt;/button&gt;
+      &lt;button class=&quot;filter-btn&quot; data-category=&quot;coffee&quot; style=&quot;padding: 0.5rem 1rem; cursor: pointer;&quot;&gt;Coffee&lt;/button&gt;
+      &lt;button class=&quot;filter-btn&quot; data-category=&quot;dessert&quot; style=&quot;padding: 0.5rem 1rem; cursor: pointer;&quot;&gt;Desserts&lt;/button&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;grid-cards&quot;&gt;
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;coffee&quot;&gt;
+        &lt;img src=&quot;images/caramel-macchiato.jpg&quot; alt=&quot;Caramel Macchiato topped with caramel drizzle&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Caramel Macchiato&lt;/h3&gt;
+        &lt;p&gt;Steamed milk with vanilla syrup, rich espresso, and caramel drizzle.&lt;/p&gt;
+        &lt;strong&gt;$4.75&lt;/strong&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;coffee&quot;&gt;
+        &lt;img src=&quot;images/hero-coffee.jpg&quot; alt=&quot;Iced Spanish Latte in a clear glass&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Iced Spanish Latte&lt;/h3&gt;
+        &lt;p&gt;Chilled espresso blended with sweetened condensed milk over ice.&lt;/p&gt;
+        &lt;strong&gt;$5.00&lt;/strong&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;coffee&quot;&gt;
+        &lt;img src=&quot;images/caramel-macchiato.jpg&quot; alt=&quot;Classic Espresso shot in a glass mug&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Classic Espresso&lt;/h3&gt;
+        &lt;p&gt;Rich, full-bodied single shot roasted in-house every morning.&lt;/p&gt;
+        &lt;strong&gt;$3.50&lt;/strong&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;dessert&quot;&gt;
+        &lt;img src=&quot;images/cheesecake.jpg&quot; alt=&quot;Slice of classic New York cheesecake&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Classic Cheesecake&lt;/h3&gt;
+        &lt;p&gt;Creamy New York style cheesecake with a buttery graham cracker crust.&lt;/p&gt;
+        &lt;strong&gt;$5.50&lt;/strong&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;dessert&quot;&gt;
+        &lt;img src=&quot;images/hero-coffee.jpg&quot; alt=&quot;Golden flaky French butter croissant&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Butter Croissant&lt;/h3&gt;
+        &lt;p&gt;Flaky, golden-brown French pastry baked fresh every morning.&lt;/p&gt;
+        &lt;strong&gt;$3.25&lt;/strong&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card menu-item&quot; data-category=&quot;dessert&quot;&gt;
+        &lt;img src=&quot;images/cheesecake.jpg&quot; alt=&quot;Rich dark chocolate fudge brownie&quot; style=&quot;width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;&quot;&gt;
+        &lt;h3&gt;Chocolate Fudge Brownie&lt;/h3&gt;
+        &lt;p&gt;Warm dark chocolate brownie served with a light dusting of cocoa.&lt;/p&gt;
+        &lt;strong&gt;$4.00&lt;/strong&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">3. about.html</span>
+      <button onclick="copyCode('code-about', this)">Copy Code</button>
+    </div>
+    <pre id="code-about">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Learn about Aura Café&#x27;s story, ethically sourced coffee, and frequently asked questions.&quot;&gt;
+  &lt;title&gt;Aura Café | About Us&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot; class=&quot;active&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;section&gt;
+      &lt;h1&gt;Our Story&lt;/h1&gt;
+      &lt;p style=&quot;margin: 1rem 0;&quot;&gt;
+        Founded in 2022, Aura Café started with a simple mission: to serve ethically sourced specialty coffee in a welcoming space designed for study, work, and relaxation. We partner directly with sustainable farms and roast our beans in small batches every week.
+      &lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;grid-cards&quot; style=&quot;margin-top: 1.5rem;&quot;&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;100% Specialty Beans&lt;/h3&gt;
+        &lt;p&gt;Hand-picked Arabica beans roasted locally for maximum freshness and aroma.&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Study &amp; Work Friendly&lt;/h3&gt;
+        &lt;p&gt;Quiet corners, comfortable wooden seating, and power outlets at every table.&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Baked Daily&lt;/h3&gt;
+        &lt;p&gt;All croissants, brownies, and cheesecakes are prepared fresh every morning.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section style=&quot;margin-top: 2.5rem;&quot;&gt;
+      &lt;h2&gt;Frequently Asked Questions&lt;/h2&gt;
+      
+      &lt;div class=&quot;card&quot; style=&quot;margin-top: 1rem;&quot;&gt;
+        &lt;button class=&quot;faq-btn&quot; style=&quot;width: 100%; text-align: left; background: none; border: none; font-weight: bold; font-size: 1rem; color: inherit; cursor: pointer;&quot;&gt;
+          + Do you offer dairy-free milk alternatives?
+        &lt;/button&gt;
+        &lt;p class=&quot;faq-answer&quot; style=&quot;display: none; margin-top: 0.6rem;&quot;&gt;
+          Yes! We offer oat, almond, soy, and coconut milk for all espresso-based drinks at no extra charge.
+        &lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card&quot; style=&quot;margin-top: 1rem;&quot;&gt;
+        &lt;button class=&quot;faq-btn&quot; style=&quot;width: 100%; text-align: left; background: none; border: none; font-weight: bold; font-size: 1rem; color: inherit; cursor: pointer;&quot;&gt;
+          + Is free Wi-Fi available for customers?
+        &lt;/button&gt;
+        &lt;p class=&quot;faq-answer&quot; style=&quot;display: none; margin-top: 0.6rem;&quot;&gt;
+          Absolutely. High-speed fiber Wi-Fi is complimentary for all guests inside the café.
+        &lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card&quot; style=&quot;margin-top: 1rem;&quot;&gt;
+        &lt;button class=&quot;faq-btn&quot; style=&quot;width: 100%; text-align: left; background: none; border: none; font-weight: bold; font-size: 1rem; color: inherit; cursor: pointer;&quot;&gt;
+          + Can I reserve a table for a group study session?
+        &lt;/button&gt;
+        &lt;p class=&quot;faq-answer&quot; style=&quot;display: none; margin-top: 0.6rem;&quot;&gt;
+          Yes, you can easily book a table for up to 10 guests through our Reservation page.
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">4. reservation.html</span>
+      <button onclick="copyCode('code-res', this)">Copy Code</button>
+    </div>
+    <pre id="code-res">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Book a table online at Aura Café for study sessions, meetings, or casual hangouts.&quot;&gt;
+  &lt;title&gt;Aura Café | Reservation&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot; class=&quot;active&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;h1&gt;Reserve a Table&lt;/h1&gt;
+    &lt;p&gt;Fill out the form below to book your spot at Aura Café.&lt;/p&gt;
+
+    &lt;form id=&quot;booking-form&quot; class=&quot;card&quot; style=&quot;max-width: 500px; margin-top: 1.5rem;&quot; novalidate&gt;
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;name&quot;&gt;Full Name *&lt;/label&gt;
+        &lt;input type=&quot;text&quot; id=&quot;name&quot; placeholder=&quot;Enter your full name&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;name-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;email&quot;&gt;Email Address *&lt;/label&gt;
+        &lt;input type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;example@email.com&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;email-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;guests&quot;&gt;Number of Guests *&lt;/label&gt;
+        &lt;input type=&quot;number&quot; id=&quot;guests&quot; min=&quot;1&quot; max=&quot;10&quot; placeholder=&quot;2&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;guests-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;date&quot;&gt;Preferred Date&lt;/label&gt;
+        &lt;input type=&quot;date&quot; id=&quot;date&quot;&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;notes&quot;&gt;Special Requests (Optional)&lt;/label&gt;
+        &lt;input type=&quot;text&quot; id=&quot;notes&quot; placeholder=&quot;e.g., Window seat, near power outlet&quot;&gt;
+      &lt;/div&gt;
+
+      &lt;button type=&quot;submit&quot; style=&quot;padding: 0.7rem 1.5rem; background: var(--primary-color); color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;&quot;&gt;
+        Confirm Reservation
+      &lt;/button&gt;
+
+      &lt;p class=&quot;success-msg&quot; id=&quot;form-success&quot;&gt;&lt;/p&gt;
+    &lt;/form&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">5. contact.html</span>
+      <button onclick="copyCode('code-contact', this)">Copy Code</button>
+    </div>
+    <pre id="code-contact">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Find Aura Café&#x27;s location, opening hours, and contact information.&quot;&gt;
+  &lt;title&gt;Aura Café | Contact &amp; Location&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot; class=&quot;active&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;h1&gt;Contact &amp; Location&lt;/h1&gt;
+    &lt;p&gt;Drop by for a cup of freshly brewed coffee or reach out to us anytime.&lt;/p&gt;
+
+    &lt;div class=&quot;grid-cards&quot;&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Visit Us&lt;/h3&gt;
+        &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;&lt;strong&gt;Address:&lt;/strong&gt; 42 Fouad Street, Downtown, Alexandria&lt;/p&gt;
+        &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;&lt;strong&gt;Phone:&lt;/strong&gt; +20 100 555 0199&lt;/p&gt;
+        &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;&lt;strong&gt;Email:&lt;/strong&gt; hello@auracafe.com&lt;/p&gt;
+        
+        &lt;h3 style=&quot;margin-top: 1.5rem;&quot;&gt;Opening Hours&lt;/h3&gt;
+        &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Sunday – Thursday: 8:00 AM – 11:00 PM&lt;/p&gt;
+        &lt;p style=&quot;margin-top: 0.5rem;&quot;&gt;Friday – Saturday: 9:00 AM – 12:00 AM&lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Inside Aura Café&lt;/h3&gt;
+        &lt;img src=&quot;images/cafe-interior.jpg&quot; alt=&quot;Cozy wooden seating area and espresso bar inside Aura Café&quot; style=&quot;width: 100%; border-radius: 6px; margin-top: 0.8rem;&quot;&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">6. css/style.css</span>
+      <button onclick="copyCode('code-css', this)">Copy Code</button>
+    </div>
+    <pre id="code-css">:root {
+  --bg-color: #fdfbf7;
+  --text-color: #2c1e16;
+  --primary-color: #8b5a2b;
+  --card-bg: #ffffff;
+}
+
+body.dark-mode {
+  --bg-color: #1a1412;
+  --text-color: #f5ebe0;
+  --primary-color: #d4a373;
+  --card-bg: #261e1b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: var(--card-bg);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.nav-links a.active {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+#theme-toggle {
+  padding: 0.4rem 0.8rem;
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.container {
+  flex: 1;
+  padding: 2rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: var(--primary-color);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.form-group { margin-bottom: 1rem; }
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+}
+.error-msg { color: #d93025; font-size: 0.85rem; display: block; }
+.success-msg { color: #188038; font-weight: bold; margin-top: 1rem; }
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--card-bg);
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  #menu-toggle { display: block; }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 5%;
+    background: var(--card-bg);
+    padding: 1rem;
+    border: 1px solid var(--primary-color);
+    z-index: 100;
+  }
+  .nav-links.show { display: flex; }
+}</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">7. js/script.js</span>
+      <button onclick="copyCode('code-js', this)">Copy Code</button>
+    </div>
+    <pre id="code-js">// 1. Mobile Menu Toggle
+const menuToggle = document.getElementById(&#x27;menu-toggle&#x27;);
+const navLinks = document.getElementById(&#x27;nav-links&#x27;);
+
+if (menuToggle) {
+  menuToggle.addEventListener(&#x27;click&#x27;, () =&gt; {
+    navLinks.classList.toggle(&#x27;show&#x27;);
+  });
+}
+
+// 2. Dark Mode with localStorage
+const themeToggle = document.getElementById(&#x27;theme-toggle&#x27;);
+if (localStorage.getItem(&#x27;theme&#x27;) === &#x27;dark&#x27;) {
+  document.body.classList.add(&#x27;dark-mode&#x27;);
+}
+
+if (themeToggle) {
+  themeToggle.addEventListener(&#x27;click&#x27;, () =&gt; {
+    document.body.classList.toggle(&#x27;dark-mode&#x27;);
+    const isDark = document.body.classList.contains(&#x27;dark-mode&#x27;);
+    localStorage.setItem(&#x27;theme&#x27;, isDark ? &#x27;dark&#x27; : &#x27;light&#x27;);
+  });
+}
+
+// 3. Menu Category Filter
+const filterBtns = document.querySelectorAll(&#x27;.filter-btn&#x27;);
+const menuItems = document.querySelectorAll(&#x27;.menu-item&#x27;);
+
+filterBtns.forEach(btn =&gt; {
+  btn.addEventListener(&#x27;click&#x27;, () =&gt; {
+    const category = btn.getAttribute(&#x27;data-category&#x27;);
+    menuItems.forEach(item =&gt; {
+      if (category === &#x27;all&#x27; || item.getAttribute(&#x27;data-category&#x27;) === category) {
+        item.style.display = &#x27;block&#x27;;
+      } else {
+        item.style.display = &#x27;none&#x27;;
+      }
+    });
+  });
+});
+
+// 4. Form Validation
+const bookingForm = document.getElementById(&#x27;booking-form&#x27;);
+if (bookingForm) {
+  bookingForm.addEventListener(&#x27;submit&#x27;, (e) =&gt; {
+    e.preventDefault();
+    let isValid = true;
+
+    const name = document.getElementById(&#x27;name&#x27;);
+    const email = document.getElementById(&#x27;email&#x27;);
+    const guests = document.getElementById(&#x27;guests&#x27;);
+
+    document.querySelectorAll(&#x27;.error-msg&#x27;).forEach(el =&gt; el.textContent = &#x27;&#x27;);
+
+    if (name.value.trim() === &#x27;&#x27;) {
+      document.getElementById(&#x27;name-error&#x27;).textContent = &#x27;Please enter your name.&#x27;;
+      isValid = false;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email.value.trim())) {
+      document.getElementById(&#x27;email-error&#x27;).textContent = &#x27;Please enter a valid email address.&#x27;;
+      isValid = false;
+    }
+
+    if (guests.value === &#x27;&#x27; || guests.value &lt; 1) {
+      document.getElementById(&#x27;guests-error&#x27;).textContent = &#x27;Please enter at least 1 guest.&#x27;;
+      isValid = false;
+    }
+
+    if (isValid) {
+      document.getElementById(&#x27;form-success&#x27;).textContent = &#x27;Table reserved successfully! We will contact you soon.&#x27;;
+      bookingForm.reset();
+    }
+  });
+}
+
+// 5. FAQ Accordion
+const faqBtns = document.querySelectorAll(&#x27;.faq-btn&#x27;);
+faqBtns.forEach(btn =&gt; {
+  btn.addEventListener(&#x27;click&#x27;, () =&gt; {
+    const answer = btn.nextElementSibling;
+    answer.style.display = answer.style.display === &#x27;block&#x27; ? &#x27;none&#x27; : &#x27;block&#x27;;
+  });
+});</pre>
+  </div>
+
+  <div class="code-box">
+    <div class="header-row">
+      <span class="file-title">8. README.md</span>
+      <button onclick="copyCode('code-readme', this)">Copy Code</button>
+    </div>
+    <pre id="code-readme"># Aura Café - Multi-Page Front-End Website
+
+A responsive, multi-page website built from scratch for **Aura Café**, a specialty coffee shop and bakery.
+
+## Pages Included
+1. **Home (`index.html`)**: Hero introduction and quick navigation to the menu.
+2. **Menu (`menu.html`)**: Interactive filterable menu (All, Coffee, Desserts).
+3. **About (`about.html`)**: Café background story and an interactive FAQ accordion.
+4. **Reservation (`reservation.html`)**: Table booking form with custom JavaScript validation.
+5. **Contact (`contact.html`)**: Location details, opening hours, and café interior preview.
+
+## Technologies Used
+- **HTML5**: Semantic structure (`header`, `nav`, `main`, `section`, `footer`) with unique titles and meta descriptions.
+- **CSS3**: Custom CSS variables, Flexbox, CSS Grid, and responsive media queries for mobile, tablet, and desktop.
+- **JavaScript (ES6)**:
+  - Responsive mobile navigation toggle.
+  - Persistent Dark Mode using `localStorage`.
+  - Live category filtering on the Menu page.
+  - Interactive FAQ accordion on the About page.
+  - Real-time client-side form validation with custom error and success messages.
+
+## How to Run Locally
+1. Clone or download this repository.
+2. Open `index.html` directly in any modern web browser.</pre>
+  </div>
+
+  <script>
+    function copyCode(elementId, btn) {
+      const text = document.getElementById(elementId).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.innerText;
+        btn.innerText = 'Copied ✓';
+        btn.style.background = '#188038';
+        setTimeout(() => {
+          btn.innerText = original;
+          btn.style.background = '#8b5a2b';
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
